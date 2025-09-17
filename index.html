@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>גרין דיי</title>
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/varela-round.css">
+    <link rel="stylesheet" href="css/bootstrap-rtl.min.css">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/custom.css">
+    <link rel="stylesheet" href="css/jquery-ui-excite-bike.min.css">
+    <link rel="stylesheet" href="css/jquery-ui-theme.min.css">
+    <link rel="stylesheet" href="css/colorbox.css">
+    <link rel="stylesheet" href="css/jquery.timepicker.min.css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+
+    <!-- Meta Tags -->
+    <meta name="description" content="Green Day בר סלטים פרימיום לחברות הייטק וארגונים">
+    <meta name="keywords" content="בר סלטים, קייטרינג, חברות הייטק, ארגונים, Green Day">
+    <meta name="author" content="Green Day">
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/logo.png" type="image/png">
+</head>
+<body>
+    <!-- Header -->
+    <header id="main-header" class="main-header">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="header-content">
+                        <div class="logo-section">
+                            <div class="logo-container">
+                                <img src="images/logo.png" alt="גרין דיי - בר סלטים פרימיום" class="header-logo">
+                            </div>
+                            <p class="tagline">בר סלטים פרימיום לחברות</p>
+                        </div>
+
+                        <!-- Mobile menu toggle -->
+                        <button class="mobile-menu-toggle">
+                            <span class="hamburger-line"></span>
+                            <span class="hamburger-line"></span>
+                            <span class="hamburger-line"></span>
+                        </button>
+
+                        <nav class="main-navigation">
+                            <ul class="nav-menu">
+                                <li><a href="#home" class="nav-link active">ראשי</a></li>
+                                <li><a href="#gallery" class="nav-link">גלריה</a></li>
+                                <li><a href="#vision" class="nav-link">החזון שלנו</a></li>
+                                <li><a href="#why-choose" class="nav-link">למה לבחור בנו</a></li>
+                                <li><a href="#tastes" class="nav-link">הטעמים שלנו</a></li>
+                                <li><a href="#contact-form" class="nav-link nav-cta">צור קשר</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main id="main-content">
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 col-md-12">
+                    <div class="hero-content">
+                        <h1 class="hero-title">Green Day בר סלטים פרימיום לחברות הייטק וארגונים</h1>
+                        <p class="hero-subtitle">דמיינו את העובדים שלכם חוזרים מהפסקת הצהריים מחויכים, מרוצים ומלאי אנרגיה — כי חיכתה להם הפתעה: בר סלטים צבעוני, טרי ואיכותי כמו במסעדה</p>
+                        <div class="hero-cta">
+                            <a href="#contact-form" class="btn btn-primary btn-lg hero-btn">קבלו הצעת מחיר</a>
+                            <a href="tel:052-2508815" class="btn btn-outline-primary btn-lg hero-btn">חייגו עכשיו</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-12">
+                    <div class="hero-image-container">
+                        <img src="images/food-salad-bar.jpeg" alt="Green Day בר סלטים - חוויה קולינרית פרימיום למשרדים" class="hero-image">
+                        <div class="hero-image-overlay">
+                            <div class="stats">
+                                <div class="stat-item">
+                                    <span class="stat-number">500+</span>
+                                    <span class="stat-label">אירועים</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">100+</span>
+                                    <span class="stat-label">חברות</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact-form" class="contact-form-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <h2>רוצים שנגיע אליכם לחברה?</h2>
+                    <p class="form-intro">מלאו את הפרטים ונחזור אליכם תוך 24 שעות עם הצעת מחיר מותאמת</p>
+                    <form id="contact-form" class="contact-form" method="POST" action="#">
+                        <div class="form-status" id="form-status"></div>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="full-name">שם מלא <span class="required">*</span></label>
+                                    <input type="text" id="full-name" name="full_name" placeholder="שם מלא" required>
+                                    <div class="error-message" id="full-name-error"></div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="mobile">מספר נייד <span class="required">*</span></label>
+                                    <input type="tel" id="mobile" name="mobile" placeholder="050-1234567" required pattern="[0-9\-]{9,12}">
+                                    <div class="error-message" id="mobile-error"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="email">כתובת אימייל (אופציונלי)</label>
+                                    <input type="email" id="email" name="email" placeholder="example@company.com">
+                                    <div class="error-message" id="email-error"></div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="company">שם החברה <span class="required">*</span></label>
+                                    <input type="text" id="company" name="company" placeholder="שם החברה" required>
+                                    <div class="error-message" id="company-error"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="event-type">סוג אירוע <span class="required">*</span></label>
+                                    <select id="event-type" name="event_type" required>
+                                        <option value="">בחרו סוג אירוע</option>
+                                        <option value="bar-salad">בר סלטים בהרכבה</option>
+                                        <option value="catering">קייטרינג חלבי לכל אירוע פרטי</option>
+                                        <option value="office-trays">מגשי אירוח למשרדים</option>
+                                    </select>
+                                    <div class="error-message" id="event-type-error"></div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="diners">מספר סועדים באירוע <span class="required">*</span></label>
+                                    <input type="number" id="diners" name="diners" placeholder="10" min="1" max="1000" required>
+                                    <div class="error-message" id="diners-error"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-12">
+                                <div class="form-group">
+                                    <label for="notes">הערות נוספות (אופציונלי)</label>
+                                    <textarea id="notes" name="notes" placeholder="לדוגמה: עדיפות תזונתיות מיוחדות, מיקום האירוע, שעות רצויות..." rows="4"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-12">
+                                <div class="form-group checkbox-group">
+                                    <input type="checkbox" id="marketing-consent" name="marketing_consent">
+                                    <label for="marketing-consent">אני מאשר קבלת הצעות שיווקיות לשירותים ו/או מוצרים של החברה (אופציונלי)</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-12">
+                                <button type="submit" class="btn btn-primary submit-btn">
+                                    <span class="btn-icon"></span>
+                                    <span class="btn-text">לשלוח פרטים</span>
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <h2>מגיעים אליכם לחברה</h2>
+                    <h4>מגבירים את שביעות הרצון של העובדים</h4>
+                </div>
+            </div>
+            <div class="row gallery-row">
+                <div class="col-md-3">
+                    <div class="gallery-item">
+                        <span>אירוע חברה</span>
+                        <button class="gallery-btn" data-image="images/company-event1.jpg">
+                            <span class="gallery-icon"></span>
+                            <img src="images/company-event1.jpg" alt="אירוע חברה">
+                        </button>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="gallery-item">
+                        <span>אירוע חברה 2025 NetApp</span>
+                        <button class="gallery-btn" data-image="images/company-event2.jpg">
+                            <span class="gallery-icon"></span>
+                            <img src="images/company-event2.jpg" alt="אירוע חברה 2025 NetApp">
+                        </button>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="gallery-item">
+                        <span>אירוע חברה</span>
+                        <button class="gallery-btn" data-image="images/company-event3.jpg">
+                            <span class="gallery-icon"></span>
+                            <img src="images/company-event3.jpg" alt="אירוע חברה">
+                        </button>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="gallery-item">
+                        <span>אירוע חברה</span>
+                        <button class="gallery-btn" data-image="images/company-event4.jpg">
+                            <span class="gallery-icon"></span>
+                            <img src="images/company-event4.jpg" alt="אירוע חברה">
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision Section -->
+    <section id="vision" class="vision-section">
+        <div class="container">
+            <!-- Brand Statement -->
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="brand-statement">
+                        <img src="images/logo.png" alt="גרין דיי" class="brand-logo">
+                        <p class="company-tagline">הטריות שמעירה רעיונות - חוויה קולינרית פרימיום למשרדים</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <h4></h4>
+                    <h3>
+                        <button class="vision-btn">החזון שלנו</button>
+                    </h3>
+                    <div class="vision-content">
+                        <p>ב-Green Day מאמינים שאוכל טוב הוא לא רק דלק לגוף – הוא חלק בלתי נפרד מתרבות ארגונית בריאה, יצירתית ומחוברת.. אנחנו מביאים למשרדים שלכם את החוויה הקולינרית שכולם מדברים עליה: בר סלטים עשיר, טרי וצבעוני, שמעורר השראה, משפר את מצב הרוח ומחזק את הקשרים בין העובדים.</p>
+                        <p>📞 מזמינים בר סלטים לחברה שלכם? צרו קשר:</p>
+                        <p>טלפון: 052-2508815</p>
+                        <p>מייל: greendaytelaviv@gmail.com</p>
+                        <p>Green Day – הטריות שמעירה רעיונות.</p>
+                        <button class="read-more-btn">קרא עוד »</button>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <img src="images/vision-desktop.jpg" alt="החזון שלנו" class="vision-image desktop-only">
+                    <img src="images/vision-mobile.jpg" alt="החזון שלנו" class="vision-image mobile-only">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="why-choose" class="faq-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <h4>למה לבחור ב-Green Day?</h4>
+                    <h4>חוויית קולינריה פרימיום, עם טריות ושירות ללא פשרות</h4>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="faq-accordion">
+                        <div class="faq-item">
+                            <h2>
+                                <button class="faq-button" data-toggle="collapse" data-target="#faq1">
+                                    <span class="faq-icon"></span>
+                                    מה מייחד את החוויה הקולינרית שלנו לעומת קייטרינג רגיל?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="faq-content">
+                                <p>בניגוד לקייטרינג רגיל, אנחנו מביאים אליכם בר סלטים חי ואינטראקטיבי. העובדים שלכם בונים את הסלט הפרטי שלהם מתוך מגוון עשיר של רכיבים טריים, רטבים ותוספות. זה לא רק ארוחה - זו חוויה קולינרית מלאה שמאפשרת לכל אחד ליהנות בדיוק ממה שהוא אוהב.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <h2>
+                                <button class="faq-button" data-toggle="collapse" data-target="#faq2">
+                                    <span class="faq-icon"></span>
+                                    האם הזמנת הבר תורמת גם למוטיבציה ולעשייה?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="faq-content">
+                                <p>בהחלט! ארוחה משותפת איכותית יוצרת אווירה חיובית, מחזקת את הקשרים בין העובדים ומעלה את המוראל. כשהעובדים חוזרים מהפסקת צהריים מרוצים ומאושרים, זה משתקף ישירות על הפרודוקטיביות ועל התרבות הארגונית.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <h2>
+                                <button class="faq-button" data-toggle="collapse" data-target="#faq3">
+                                    <span class="faq-icon"></span>
+                                    האם ההתאמה לתזונות שונות באמת מהותית?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="faq-content">
+                                <p>זה קריטי! בצוות גדול יש תמיד מגוון רחב של העדפות ומגבלות תזונתיות. הבר שלנו מאפשר לכל עובד לבנות את הארוחה המושלמת עבורו - צמחוני, טבעוני, ללא גלוטן, דל פחמימות או כל העדפה אחרת. כולם אוכלים יחד, אבל כל אחד מקבל בדיוק מה שהוא רוצה.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <h2>
+                                <button class="faq-button" data-toggle="collapse" data-target="#faq4">
+                                    <span class="faq-icon"></span>
+                                    למה ההזמנה שלכם כל כך פשוטה ונגישה?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="faq-content">
+                                <p>אנחנו מבינים שמנהלי משאבי אנוש וארגון אירועים עמוסים מאוד. לכן פיתחנו תהליך הזמנה פשוט ויעיל - שיחה קצרה, מספר שאלות בסיסיות, והכל מתואם. אנחנו דואגים לכל הפרטים כדי שתוכלו להתרכז במה שחשוב לכם.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <h2>
+                                <button class="faq-button" data-toggle="collapse" data-target="#faq5">
+                                    <span class="faq-icon"></span>
+                                    איך בר הסלטים שלנו תורם לשביעות רצון העובדים?
+                                </button>
+                            </h2>
+                            <div id="faq5" class="faq-content">
+                                <p>עובדים מרוצים הם עובדים יותר יצירתיים ומעורבים. כשהחברה משקיעה באיכות חיי העובדים ובחוויות חיוביות במהלך יום העבודה, זה מראה שהיא באמת אכפת לה מהצוות. ארוחה טובה זה לא רק אוכל - זה הודעה שהארגון מעריך ומשקיע בעובדיו.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Food Tastes Section -->
+    <section id="tastes" class="food-tastes-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <h2>אזור ההיכרות עם הטעמים שלנו – טעימה מתוך חוויית Green Day</h2>
+                    <h4>ב־Green Day אנחנו מאמינים שצריך לחוות אוכל – לא רק לראות אותו. בחנות שלנו ברחוב המסגר 48 בתל אביב תמצאו שפע אינסופי של טעמים, צבעים וריחות, הרבה מעבר למה שניתן להציג כאן. בחרנו לשתף אתכן בקמצוץ מההיצע, כדי שתוכלו להתרשם מהאיכות, הטריות והגיוון שמחכים לכן ולצוות שלכן באירועים, בפינות קפה או בארוחות הצהריים במשרד.</h4>
+                </div>
+            </div>
+            <div class="row food-categories">
+                <div class="col-md-4">
+                    <div class="food-category">
+                        <img src="images/food-salads.jpg" alt="סלטים לפי בחירה – בדיוק כמו שאתם אוהבים">
+                        <h3>סלטים לפי בחירה – בדיוק כמו שאתם אוהבים</h3>
+                        <p></p>
+                        <p><button class="read-more-btn">קרא עוד »</button></p>
+                        <p></p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="food-category">
+                        <img src="images/food-sandwiches.jpeg" alt="כריכים וטוסטים – ארוחה ביד אחת">
+                        <h3>כריכים וטוסטים – ארוחה ביד אחת</h3>
+                        <p></p>
+                        <p><button class="read-more-btn">קרא עוד »</button></p>
+                        <p></p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="food-category">
+                        <img src="images/food-pasta.jpeg" alt="פסטה – איטליה בצלחת">
+                        <h3>פסטה – איטליה בצלחת</h3>
+                        <p></p>
+                        <p><button class="read-more-btn">קרא עוד »</button></p>
+                        <p></p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="food-category">
+                        <img src="images/food-hummus.jpeg" alt="חומוס עם כל התוספות – הטעם האותנטי במלואו">
+                        <h3>חומוס עם כל התוספות – הטעם האותנטי במלואו</h3>
+                        <p></p>
+                        <p><button class="read-more-btn">קרא עוד »</button></p>
+                        <p></p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="food-category">
+                        <img src="images/food-salad-bar.jpeg" alt="בר סלטים – חגיגה של טריות וצבעים">
+                        <h3>בר סלטים – חגיגה של טריות וצבעים</h3>
+                        <p></p>
+                        <p><button class="read-more-btn">קרא עוד »</button></p>
+                        <p></p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="food-category">
+                        <img src="images/food-breakfast.jpeg" alt="שקשוקה וארוחות בוקר – להתחיל את היום בטוב">
+                        <h3>שקשוקה וארוחות בוקר – להתחיל את היום בטוב</h3>
+                        <p></p>
+                        <p><button class="read-more-btn">קרא עוד »</button></p>
+                        <p></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Logos Section -->
+    <section id="clients" class="clients-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <h3>מבין לקוחותינו</h3>
+                </div>
+            </div>
+            <div class="row clients-logos">
+                <div class="col-md-2">
+                    <img src="images/client-logo1.jpg" alt="לקוח Green Day">
+                </div>
+                <div class="col-md-2">
+                    <img src="images/client-logo2.jpg" alt="לקוח Green Day">
+                </div>
+                <div class="col-md-2">
+                    <img src="images/client-logo3.jpg" alt="לקוח Green Day">
+                </div>
+                <div class="col-md-2">
+                    <img src="images/client-logo4.jpg" alt="לקוח Green Day">
+                </div>
+                <div class="col-md-2">
+                    <img src="images/client-logo5.jpg" alt="לקוח Green Day">
+                </div>
+                <div class="col-md-2">
+                    <img src="images/client-logo6.jpg" alt="לקוח Green Day">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="footer-info">
+                        <div class="location">
+                            <span class="icon"></span>
+                            <span>המסגר 48, תל אביב</span>
+                        </div>
+                        <div class="hours">
+                            <span class="icon"></span>
+                            <span>א-ה 8:00-16:00</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="footer-credits">
+                        <div class="copyright">
+                            <span>© כל הזכויות שמורות</span>
+                            <span>גרין דיי</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cookie Notice -->
+    <div id="cookie-notice" class="cookie-notice">
+        <div class="cookie-content">
+            <div class="cookie-title">אנו משתמשים בעוגיות</div>
+            <p>
+                כדי לשפר את חוויית הגלישה שלך, לנתח שימוש באתר, ולהציע לך תוכן מותאם אישית. באפשרותך לקרוא עוד על האופן שבו אנו אוספים ומשתמשים במידע שלך ב
+                <a href="#" class="privacy-link">מדיניות הפרטיות</a>
+                . בלחיצה על "מאשר" אתה נותן את הסכמתך לשימוש בעוגיות.
+            </p>
+            <button id="accept-cookies" class="btn btn-primary">מאשר</button>
+        </div>
+    </div>
+
+    <!-- Back to Top -->
+    <a href="#" class="back-to-top" id="back-to-top">
+        <img src="images/cd-top-arrow.svg" alt="חץ לחזרה לראש העמוד">
+    </a>
+    </main>
+
+    <!-- JavaScript Files -->
+    <script src="js/jquery.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/loadingoverlay.min.js"></script>
+    <script src="js/javascript.js"></script>
+    <script src="js/jquery.colorbox-min.js"></script>
+    <script src="js/jquery.colorbox-he.js"></script>
+    <script src="js/jquery-ui.min.js"></script>
+    <script src="js/jquery.timepicker.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/jquery.mousewheel.min.js"></script>
+    <script src="js/jquery.signature.min.js"></script>
+    <script src="js/jquery.ui.touch-punch.min.js"></script>
+    <script src="js/sweetalert2.min.js"></script>
+    <script src="js/WebsiteFunctions.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script>
+        $(document).ready(function() {
+            // Mobile navigation toggle
+            $('.mobile-menu-toggle').click(function() {
+                $(this).toggleClass('active');
+                $('.nav-menu').toggleClass('active');
+            });
+
+            // Close mobile menu when clicking on a link
+            $('.nav-link').click(function() {
+                $('.mobile-menu-toggle').removeClass('active');
+                $('.nav-menu').removeClass('active');
+            });
+
+            // Smooth scrolling for navigation links
+            $('.nav-link').click(function(e) {
+                e.preventDefault();
+                var target = $(this).attr('href');
+                if ($(target).length) {
+                    $('html, body').animate({
+                        scrollTop: $(target).offset().top - 80
+                    }, 800);
+
+                    // Update active navigation
+                    $('.nav-link').removeClass('active');
+                    $(this).addClass('active');
+                }
+            });
+
+            // Form validation functions
+            function validateField(fieldId, validationFn, errorMessage) {
+                var field = $('#' + fieldId);
+                var errorContainer = $('#' + fieldId + '-error');
+                var value = field.val().trim();
+
+                if (!validationFn(value)) {
+                    field.addClass('error');
+                    errorContainer.text(errorMessage);
+                    return false;
+                } else {
+                    field.removeClass('error');
+                    errorContainer.text('');
+                    return true;
+                }
+            }
+
+            function isValidName(name) {
+                return name.length >= 2;
+            }
+
+            function isValidPhone(phone) {
+                return /^[0-9\-\+\s]{9,15}$/.test(phone);
+            }
+
+            function isValidEmail(email) {
+                return email === '' || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+            }
+
+            function isValidCompany(company) {
+                return company.length >= 2;
+            }
+
+            function isValidDiners(diners) {
+                return diners && parseInt(diners) > 0 && parseInt(diners) <= 1000;
+            }
+
+            // Real-time validation
+            $('#full-name').on('blur input', function() {
+                validateField('full-name', isValidName, 'שם מלא חייב לכלול לפחות 2 תווים');
+            });
+
+            $('#mobile').on('blur input', function() {
+                validateField('mobile', isValidPhone, 'מספר נייד לא תקין. אנא הכניסו מספר תקין');
+            });
+
+            $('#email').on('blur input', function() {
+                validateField('email', isValidEmail, 'כתובת אימייל לא תקינה');
+            });
+
+            $('#company').on('blur input', function() {
+                validateField('company', isValidCompany, 'שם החברה חייב לכלול לפחות 2 תווים');
+            });
+
+            $('#event-type').on('change', function() {
+                var errorContainer = $('#event-type-error');
+                if ($(this).val() === '') {
+                    $(this).addClass('error');
+                    errorContainer.text('אנא בחרו סוג אירוע');
+                } else {
+                    $(this).removeClass('error');
+                    errorContainer.text('');
+                }
+            });
+
+            $('#diners').on('blur input', function() {
+                validateField('diners', isValidDiners, 'מספר סועדים חייב להיות בין 1 ל-1000');
+            });
+
+            // Contact form submission
+            $('#contact-form').submit(function(e) {
+                e.preventDefault();
+
+                // Clear previous status
+                $('#form-status').text('').removeClass('success error');
+
+                // Validate all fields
+                var isValidForm = true;
+                isValidForm &= validateField('full-name', isValidName, 'שם מלא חייב לכלול לפחות 2 תווים');
+                isValidForm &= validateField('mobile', isValidPhone, 'מספר נייד לא תקין');
+                isValidForm &= validateField('email', isValidEmail, 'כתובת אימייל לא תקינה');
+                isValidForm &= validateField('company', isValidCompany, 'שם החברה חייב');
+                isValidForm &= validateField('diners', isValidDiners, 'מספר סועדים חייב להיות בין 1 ל-1000');
+
+                // Check event type
+                if ($('#event-type').val() === '') {
+                    $('#event-type').addClass('error');
+                    $('#event-type-error').text('אנא בחרו סוג אירוע');
+                    isValidForm = false;
+                }
+
+                if (isValidForm) {
+                    // Show loading state
+                    $('#form-status').text('שולח את הטופס...').addClass('loading');
+
+                    // Simulate form submission (replace with actual submission logic)
+                    setTimeout(function() {
+                        $('#form-status').removeClass('loading').addClass('success')
+                            .text('תודה! הטופס נשלח בהצלחה. נחזור אליכם תוך 24 שעות.');
+
+                        // Reset form after success
+                        setTimeout(function() {
+                            $('#contact-form')[0].reset();
+                            $('.error-message').text('');
+                            $('input, select, textarea').removeClass('error');
+                            $('#form-status').text('').removeClass('success');
+                        }, 3000);
+                    }, 1000);
+                } else {
+                    $('#form-status').addClass('error').text('אנא תקנו את השגיאות בטופס');
+                    // Focus on first error field
+                    $('.error').first().focus();
+                }
+            });
+
+            // FAQ accordion
+            $('.faq-button').click(function() {
+                var target = $(this).data('target');
+                var isOpen = $(target).is(':visible');
+
+                // Close all FAQ items
+                $('.faq-content').slideUp();
+
+                // Open clicked item if it wasn't already open
+                if (!isOpen) {
+                    $(target).slideDown();
+                }
+            });
+
+            // Gallery lightbox
+            $('.gallery-btn').click(function() {
+                var imageSrc = $(this).data('image');
+                $.colorbox({
+                    href: imageSrc,
+                    photo: true,
+                    maxWidth: '90%',
+                    maxHeight: '90%'
+                });
+            });
+
+            // Cookie notice
+            $('#accept-cookies').click(function() {
+                $('#cookie-notice').fadeOut();
+                localStorage.setItem('cookiesAccepted', 'true');
+            });
+
+            // Check if cookies were already accepted
+            if (localStorage.getItem('cookiesAccepted') === 'true') {
+                $('#cookie-notice').hide();
+            }
+
+            // Back to top button
+            $(window).scroll(function() {
+                if ($(this).scrollTop() > 100) {
+                    $('#back-to-top').addClass('show');
+                } else {
+                    $('#back-to-top').removeClass('show');
+                }
+            });
+
+            $('#back-to-top').click(function(e) {
+                e.preventDefault();
+                $('html, body').animate({scrollTop: 0}, 800);
+            });
+
+
+            // Header scroll effect
+            $(window).scroll(function() {
+                var scroll = $(window).scrollTop();
+                if (scroll >= 50) {
+                    $('#main-header').addClass('scrolled');
+                } else {
+                    $('#main-header').removeClass('scrolled');
+                }
+            });
+
+            // Highlight active section in navigation
+            $(window).scroll(function() {
+                var scrollPosition = $(window).scrollTop() + 100;
+
+                $('.nav-link').each(function() {
+                    var target = $(this).attr('href');
+                    if ($(target).length) {
+                        var sectionTop = $(target).offset().top;
+                        var sectionBottom = sectionTop + $(target).outerHeight();
+
+                        if (scrollPosition >= sectionTop && scrollPosition < sectionBottom) {
+                            $('.nav-link').removeClass('active');
+                            $(this).addClass('active');
+                        }
+                    }
+                });
+            });
+
+            // Keyboard navigation for mobile menu
+            $(document).keydown(function(e) {
+                if (e.key === 'Escape') {
+                    $('.mobile-menu-toggle').removeClass('active');
+                    $('.nav-menu').removeClass('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

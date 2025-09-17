@@ -1,0 +1,52 @@
+<!-- Replace your current form tag with this: -->
+<form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" id="contact-form" class="contact-form">
+    <input type="hidden" name="_next" value="https://yourdomain.com/thank-you.html">
+    <input type="hidden" name="_subject" value="בקשה חדשה מאתר Green Day">
+    <input type="hidden" name="_language" value="he">
+
+    <!-- Your existing form fields exactly as they are -->
+    <div class="form-group">
+        <label for="full-name">שם מלא <span class="required">*</span></label>
+        <input type="text" id="full-name" name="full_name" placeholder="שם מלא" required>
+    </div>
+
+    <!-- ... rest of your fields ... -->
+
+    <button type="submit">לשלוח פרטים</button>
+</form>
+
+<!-- You'll also need to modify the JavaScript to handle the Formspree submission -->
+<script>
+$(document).ready(function() {
+    $('#contact-form').submit(function(e) {
+        e.preventDefault();
+
+        // Your existing validation code here...
+
+        if (isValidForm) {
+            // Show loading state
+            $('#form-status').text('שולח את הטופס...').addClass('loading');
+
+            // Submit to Formspree
+            $.ajax({
+                url: $(this).attr('action'),
+                method: 'POST',
+                data: $(this).serialize(),
+                dataType: 'json',
+                success: function() {
+                    $('#form-status').removeClass('loading').addClass('success')
+                        .text('תודה! הטופס נשלח בהצלחה. נחזור אליכם תוך 24 שעות.');
+                    setTimeout(function() {
+                        $('#contact-form')[0].reset();
+                        $('#form-status').text('').removeClass('success');
+                    }, 3000);
+                },
+                error: function() {
+                    $('#form-status').removeClass('loading').addClass('error')
+                        .text('שגיאה בשליחת הטופס. אנא נסו שוב.');
+                }
+            });
+        }
+    });
+});
+</script>
