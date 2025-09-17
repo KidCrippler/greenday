@@ -478,18 +478,6 @@
         </div>
     </footer>
 
-    <!-- Cookie Notice -->
-    <div id="cookie-notice" class="cookie-notice">
-        <div class="cookie-content">
-            <div class="cookie-title">אנו משתמשים בעוגיות</div>
-            <p>
-                כדי לשפר את חוויית הגלישה שלך, לנתח שימוש באתר, ולהציע לך תוכן מותאם אישית. באפשרותך לקרוא עוד על האופן שבו אנו אוספים ומשתמשים במידע שלך ב
-                <a href="#" class="privacy-link">מדיניות הפרטיות</a>
-                . בלחיצה על "מאשר" אתה נותן את הסכמתך לשימוש בעוגיות.
-            </p>
-            <button id="accept-cookies" class="btn btn-primary">מאשר</button>
-        </div>
-    </div>
 
     <!-- Back to Top -->
     <a href="#" class="back-to-top" id="back-to-top">
@@ -684,16 +672,6 @@
                 });
             });
 
-            // Cookie notice
-            $('#accept-cookies').click(function() {
-                $('#cookie-notice').fadeOut();
-                localStorage.setItem('cookiesAccepted', 'true');
-            });
-
-            // Check if cookies were already accepted
-            if (localStorage.getItem('cookiesAccepted') === 'true') {
-                $('#cookie-notice').hide();
-            }
 
             // Back to top button
             $(window).scroll(function() {
